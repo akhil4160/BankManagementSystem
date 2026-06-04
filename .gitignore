@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Java
+*.class
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
